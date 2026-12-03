@@ -59,7 +59,7 @@
     }
   }, { threshold: 0.35 }) : null;
   for (const v of vids) {
-    if (reduce || !io) { if (!v.closest('.tile')) v.controls = true; v.preload = 'metadata'; continue; }
+    if (reduce || !io) { if (!v.closest('.tile, .ccard')) v.controls = true; v.preload = 'metadata'; continue; }
     io.observe(v);
   }
 }
