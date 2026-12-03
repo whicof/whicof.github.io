@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JustifAI · Nicolas Figuccio</title>
+<meta name="description" content="Would school admins trust an AI to check absence documents?">
+<meta property="og:title" content="JustifAI · Nicolas Figuccio">
+<meta property="og:description" content="Would school admins trust an AI to check absence documents?">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/img/og-image.jpg">
+<meta name="theme-color" content="#1c414d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231c414d'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' text-anchor='middle' fill='%23ffd785'%3ENF%3C/text%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/outfit-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><a class="brand" href="index.html">Nicolas Figuccio<span>Head of Design</span></a>
+<nav class="nav" aria-label="Main"><a href="index.html#work">Work</a><a href="index.html#method">How I work</a><a href="index.html#about">About</a><a class="cta" href="index.html#contact">Contact</a></nav></div></header>
+<main id="main">
+<section class="divider band"><div class="wrap">
+<div><p class="label">Case 03 · AI checks</p><h1>JustifAI</h1><p class="q">Would school admins trust an AI to check absence documents?</p>
+<p class="role"><b>My role</b>Lead designer · with a PO and 3 developers · June 2025</p><nav class="crumbs" aria-label="Case studies"><a href="campus-app.html">01 · All-in-One Student App</a><a href="automation-builder.html">02 · Automation Builder</a><span aria-current="page">03 · JustifAI</span><a href="design-system.html">04 · Design system</a><a href="croix-bleue.html">05 · Croix Bleue</a></nav></div>
+<div class="big" aria-hidden="true">03</div></div></section>
+<section class="band" aria-labelledby="ctx"><div class="wrap">
+<h2 id="ctx">Every document read by hand.<br>The final call stays theirs.</h2>
+<div class="ctx"><div><p class="label">The problem</p><div class="cards"><div class="card"><p class="label">Volume</p><b>50 to 100</b><p>justification documents a week for each admin, at a 2,000-student school.</p></div><div class="card"><p class="label">Process</p><b>By hand</b><p>Each document downloaded and read, then accepted or refused one at a time.</p></div><div class="card"><p class="label">The need</p><b>Final call</b><p>Admins want to save time, but the decision stays theirs.</p></div></div><div class="box we"><p class="label">What we learned</p><p><strong>Insight ·</strong> 3 in 4 AI rejections were overruled in 30 days, mostly on one document type.</p><p><strong>Insight ·</strong> rules hidden in the settings went unused: 2 of 41 switched on. Shown in the flow, 20 were live a week later in 15 schools.</p></div></div>
+<div><figure class="media"><video class="loop" muted loop playsinline preload="none" poster="assets/img/justifai-poster.webp" width="1320" height="772" aria-label="The absence documents list with a JustifAI suggestion next to each document."><source src="assets/video/justifai.mp4" type="video/mp4"></video><figcaption>In the product · a suggestion next to each document</figcaption></figure><div class="box dec"><p class="label">What we decided</p><p><strong>Decision ·</strong> JustifAI suggests accepting or refusing, says why and flags falsified documents. One sentence of disagreement becomes a rule for the school.</p><p><strong>Trade-off ·</strong> JustifAI only suggests, so it saves less time than full automation would, but admins keep the final call.</p></div></div></div>
+</div></section>
+<section class="band" style="background:var(--mist)" aria-labelledby="method"><div class="wrap">
+<p class="label">Method</p><h2 id="method">I watched admins check documents before writing a single prompt.</h2>
+<ol class="steps6" style="margin-top:36px"><li><h3>01 · Schools</h3><p>Interviews with school managers: what makes a document valid</p></li><li><h3>02 · Observation</h3><p>Admins at work: the official procedure vs what they really check</p></li><li><h3>03 · Blueprint</h3><p>Service blueprint: what the AI does, what admins keep</p></li><li><h3>04 · CASTLE</h3><p>Goals, signals and metrics agreed with the PM before design</p></li><li><h3>05 · Test set</h3><p>300 real documents as test cases, before launch</p></li><li><h3>06 · Design + RITE</h3><p>Suggestion screen, 3 to 5 admins a round, fixed before the next</p></li></ol>
+<div class="tablebox"><p class="label">Metrics and KPIs, set before design, tracked in Amplitude and Langfuse</p><div class="scroll"><table class="stack"><thead><tr><th scope="col">CASTLE</th><th scope="col">Goal</th><th scope="col">Signal</th><th scope="col">Metric</th></tr></thead><tbody><tr><td data-l="CASTLE">Cognitive load</td><td data-l="Goal">Checking feels lighter</td><td data-l="Signal">NASA-TLX after a session</td><td data-l="Metric">−32% vs checking by hand</td></tr><tr><td data-l="CASTLE">Advanced features</td><td data-l="Goal">Admins teach JustifAI their rules</td><td data-l="Signal">Rules written from a disagreement</td><td data-l="Metric">41% of admins wrote at least one</td></tr><tr><td data-l="CASTLE">Satisfaction</td><td data-l="Goal">Admins trust the suggestion</td><td data-l="Signal">SUS, overrides by document type</td><td data-l="Metric">SUS 81; 9 in 10 suggestions kept</td></tr><tr><td data-l="CASTLE">Task efficiency</td><td data-l="Goal">Faster decisions</td><td data-l="Signal">Time per document</td><td data-l="Metric">38 s median, down from about 2 min</td></tr><tr><td data-l="CASTLE">Learnability</td><td data-l="Goal">Admins work alone quickly</td><td data-l="Signal">Decisions made without help</td><td data-l="Metric">2 days to reach 50 decisions alone</td></tr><tr><td data-l="CASTLE">Errors</td><td data-l="Goal">Fewer wrong decisions</td><td data-l="Signal">Documents accepted by mistake</td><td data-l="Metric">−60% after the AI check</td></tr></tbody></table></div></div>
+<p class="kpi"><strong>Business KPIs ·</strong> documents decided with JustifAI each month (4,145 → 20,780), cancellations (2 points fewer) and revenue from the paid AI option (about €30k).</p>
+</div></section>
+<section class="band" aria-labelledby="ba"><div class="wrap">
+<h2 id="ba">Each document now comes with a suggestion to check.</h2>
+<div class="ba" style="margin-top:36px"><div class="before"><p class="label">Before</p><figure class="media"><img src="assets/img/justifai-before.webp" width="760" height="444" alt="The absence documents list before JustifAI, with statuses set by hand." loading="lazy" decoding="async"></figure><p>Each document downloaded and read, then accepted or refused by hand.</p><ol class="howto"><li><span>1</span><div><h3>Read the suggestion</h3><p>Decision first, then the reason and the line it comes from.</p></div></li><li><span>2</span><div><h3>Check what is flagged</h3><p>JustifAI flags missing dates and falsified documents instead of guessing.</p></div></li><li><span>3</span><div><h3>Disagree once</h3><p>The admin’s sentence becomes a rule for the school.</p></div></li></ol></div>
+<div><p class="label">After</p><figure class="media"><video class="loop" muted loop playsinline preload="none" poster="assets/img/justifai-poster.webp" width="1320" height="772" aria-label="JustifAI shows its suggestion and its reason next to each absence document."><source src="assets/video/justifai.mp4" type="video/mp4"></video><figcaption>JustifAI’s suggestion and its reason, next to each document.</figcaption></figure></div></div>
+</div></section>
+<section class="band teal results" aria-labelledby="res"><div class="wrap grid">
+<div><p class="label">JustifAI · Results</p><h2 id="res">Admins adopted JustifAI and still make the final call.</h2><p class="hero-n sm">4,145 → 20,780</p><p class="hero-p">documents decided with JustifAI each month, Nov 2025 → Nov 2026 (to 28 Nov)</p>
+<div class="cards" style="grid-template-columns:repeat(2,minmax(0,1fr))"><div class="card"><p class="label">For Edusign</p><b>+€47k</b><p>yearly revenue (ARR): about €17k kept with 2 points fewer cancellations, and about €30k from a paid AI option</p></div><div class="card"><p class="label">For admins</p><b>3-4 h → 1 h</b><p>a week for 50 to 100 documents at a 2,000-student school: by hand, then with JustifAI at 38 s a document (median)</p></div></div></div>
+<div><div class="chart"><h3>JustifAI decisions per month</h3><img src="assets/img/justifai-chart.webp" width="1180" height="840" alt="Bar chart of JustifAI decisions per month from November 2025 to November 2026: 4,145 in November 2025, a low of 793 in August, 20,780 in November 2026." loading="lazy"><p class="small">November 2026 counted to 28 Nov. July and August: summer holidays.</p><p class="track">I track accuracy next to adoption: admins keep 9 in 10 suggestions, and I read overrides by document type. If overrides fell to almost zero, I would worry that admins had stopped reading.</p></div></div></div></section>
+<section class="band" style="padding-block:40px"><div class="wrap next"><a href="automation-builder.html"><small>Previous project</small><b>Automation Builder</b></a><a class="r" href="design-system.html"><small>Next project · 04 of 05</small><b>Design system</b></a></div></section>
+</main>
+<footer><div class="wrap"><span>Coded prototypes, data and full case studies on request.</span><span>© 2026 Nicolas Figuccio · Mougins, France</span></div></footer>
+<script>
+{
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const vids = Array.from(document.querySelectorAll('video.loop'));
+  const io = 'IntersectionObserver' in window ? new IntersectionObserver((entries) => {
+    for (const en of entries) {
+      const v = en.target;
+      if (en.isIntersecting) { if (v.preload !== 'auto') { v.preload = 'auto'; v.load(); } v.play().catch(() => { v.controls = true; }); }
+      else { v.pause(); }
+    }
+  }, { threshold: 0.35 }) : null;
+  for (const v of vids) {
+    if (reduce || !io) { if (!v.closest('.tile')) v.controls = true; v.preload = 'metadata'; continue; }
+    io.observe(v);
+  }
+}
+</script>
+</body>
+</html>
